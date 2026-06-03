@@ -1,6 +1,6 @@
 # User Acceptance Testing (UAT) Checklist
 
-**Project:** PoC #80 — Revenue-Based Financing Simulator  
+**Project:** PoC #80 — InfoCreon Internship - Revenue Based Financing Simulator  
 **Tester:** Anirudh A Menon  
 
 | ID | Feature | Requirement | Result |

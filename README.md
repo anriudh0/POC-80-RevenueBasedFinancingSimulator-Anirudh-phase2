@@ -1,23 +1,22 @@
-# Revenue-Based Financing Simulator
+# InfoCreon Internship - Revenue Based Financing Simulator
 
 PoC #80 for the Real Rails Intelligence Library. This simulator provides a high-fidelity environment for modeling Revenue-Based Financing (RBF) contracts and comparing them against traditional equity dilution.
 
 ## 🔷 Intelligence Dashboard
 
-![Desktop Dashboard](screenshots/desktop.png)
+![Wide Screen Dashboard](screenshots/wide-screen.png)
 *Cinematic Dark Dashboard featuring real-time RBF modeling.*
 
-## 🎥 Demo Video
+## 📱 Intelligence Hub & Signature
 
-https://github.com/user-attachments/assets/7ef594b4-6eb4-4fa7-a01d-055e7586afc8
+![Sidebar and Signature](screenshots/sidebar.png)
+*Slide-over Intelligence Panel and Architect Signature.*
+
+![Developer Signature](screenshots/dev-sign.png)
+*Architect Metadata Signature.*
 
 <br/>
 <br/>
-
-*Watch the simulator in action, featuring real-time data updates and cinematic transitions.*
-
-![Mobile View](screenshots/mobile.png)
-*Responsive mobile-first storytelling.*
 
 ## 🚀 Key Features
 
