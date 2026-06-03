@@ -10,7 +10,7 @@ import {
   toRequestBody,
 } from "@/lib/simulator";
 
-const API_ROOT = "http://127.0.0.1:8000";
+const API_ROOT = "";
 
 export function useRbfSimulator(overrides?: Partial<SimulatorInputs>) {
   const [inputs, setInputs] = useState<SimulatorInputs>(defaultInputs);

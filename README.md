@@ -33,6 +33,31 @@ PoC #80 for the Real Rails Intelligence Library. This simulator provides a high-
 - **Frontend:** Next.js 15, TypeScript, Tailwind CSS, shadcn/ui, Recharts, Framer Motion.
 - **Backend:** Python 3.14, FastAPI, Pydantic, Scipy-based bisection (IRR).
 
+<br/>
+<br/>
+
+## 🐳 Docker Setup (Phase 2)
+
+To run the application in a truly portable, cloud-mirrored environment:
+
+1.  **Build and Start**:
+    ```bash
+    docker compose up --build
+    ```
+2.  **Access the Application**:
+    - **Frontend**: [http://localhost:3000](http://localhost:3000)
+    - **Backend API**: [http://localhost:8000/health](http://localhost:8000/health)
+
+3.  **Validation**:
+    Ensure the frontend successfully fetches data from the backend container (check the "Intelligence Dashboard" for live data).
+
+4.  **Stop**:
+    ```bash
+    docker compose down
+    ```
+
+## 🛠️ Local Development (Phase 1)
+
 ## 📖 Prerequisites
 
 - **Python 3.14+**
