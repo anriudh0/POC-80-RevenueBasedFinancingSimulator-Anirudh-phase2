@@ -11,6 +11,8 @@ RUN npm ci
 COPY . .
 
 # Build the application
+ARG BACKEND_URL
+ENV BACKEND_URL=$BACKEND_URL
 ENV NEXT_TELEMETRY_DISABLED=1
 RUN npm run build
 
