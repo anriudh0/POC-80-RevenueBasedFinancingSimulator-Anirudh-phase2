@@ -1,0 +1,6 @@
+End-to-End Test Report: POC-80 RBF Simulator
+Target URL: https://aca-poc80-frontend.graysand-cf4c4844.southeastasia.azurecontainerapps.io
+--------------------------------------------------
+[Visual Load] - PASS : Dashboard header is visible.
+[Handshake] - PASS : Intelligence Hub panel opened successfully.
+[Signature] - PASS : Architect name 'Anirudh A. Menon' verified.

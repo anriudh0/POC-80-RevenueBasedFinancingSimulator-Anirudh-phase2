@@ -1,5 +1,9 @@
 # InfoCreon Internship - Revenue Based Financing Simulator
 
+**Live URL:** [https://aca-poc80-frontend.graysand-cf4c4844.southeastasia.azurecontainerapps.io](https://aca-poc80-frontend.graysand-cf4c4844.southeastasia.azurecontainerapps.io)
+
+**Status:** Phase 2 Complete (Automation Certified 🤖)
+
 PoC #80 for the Real Rails Intelligence Library. This simulator provides a high-fidelity environment for modeling Revenue-Based Financing (RBF) contracts and comparing them against traditional equity dilution.
 
 ## 🔷 Intelligence Dashboard
@@ -99,6 +103,24 @@ To verify the engineering integrity of the project:
 
 - **Logic Engine:** `pytest backend/tests`
 - **User Flow (E2E):** `cd frontend; npm run test:e2e` (Ensure both servers are running first).
+
+---
+
+## 🤖 Automated Quality Gate (Phase 2 Finale)
+
+To ensure the cloud-deployed system is fully operational, we use automated Selenium E2E testing.
+
+### 🧪 Running Selenium Tests
+1.  **Environment Setup**:
+    ```bash
+    pip install selenium webdriver-manager
+    ```
+2.  **Execute Validation**:
+    ```bash
+    python test_poc80.py
+    ```
+3.  **Result**: 
+    A `Test_Report_RBF_Simulator.txt` will be generated with a Pass/Fail status for Visual Load, API Handshake, and Signature verification.
 
 ---
 
